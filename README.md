@@ -1,6 +1,6 @@
 # EHSAN - BluePill PCB Design
 
-\<p align="center">   \<b>Custom PCB Design using Altium Designer\</b> \</p>
+Custom PCB Design using Altium Designer
 
 ## 📌 Project Overview
 
