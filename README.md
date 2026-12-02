@@ -14,7 +14,7 @@ The design features a modular hardware architecture using pin headers, allowing 
 
 ### 3D PCB View
 
-
+![3D PCB View](PCB-3D.png)
 
 ### PCB Layout
 
